@@ -7,7 +7,6 @@ All of the Angular 2 items are in the Areas -> ItemDetail -> InitialAmount -> ts
 The output is placed in the adjacent Scripts folders 
 
 For example the IdHome Controller is hit one time when first accessing the ItemDetail section:
-
     [Authorize]
     public class IdHomeController : Controller
     {
@@ -17,7 +16,6 @@ For example the IdHome Controller is hit one time when first accessing the ItemD
             return View();
         }
     }
-
 Then you're in it's NG2 SPA.  
 The same for InitialAmount & Tester Controllers
 
